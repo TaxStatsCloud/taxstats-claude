@@ -10,6 +10,9 @@
   },
   "homepage": "https://portal.taxstats.co.uk/claude",
   "privacyPolicyUrl": "https://portal.taxstats.co.uk/legal/privacy-policy",
+  "termsOfServiceUrl": "https://portal.taxstats.co.uk/legal/terms",
+  "documentationUrl": "https://portal.taxstats.co.uk/claude",
+  "supportUrl": "https://portal.taxstats.co.uk/contact",
   "repository": "https://github.com/TaxStatsCloud/taxstats-claude",
   "license": "MIT",
   "keywords": [
