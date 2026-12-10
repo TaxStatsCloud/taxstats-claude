@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taxstats": {
+      "type": "http",
+      "url": "https://claude.taxstats.co.uk/mcp"
+    }
+  }
+}

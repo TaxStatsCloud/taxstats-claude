@@ -1,0 +1,15 @@
+{
+  "name": "taxstats",
+  "displayName": "TaxStats",
+  "version": "1.0.0",
+  "description": "Work with your business's books on TaxStats from Claude: ask about profit, cash, VAT and unpaid invoices, and prepare invoices, bills, expenses and bank reconciliations for an owner or admin to approve in TaxStats.",
+  "author": {
+    "name": "TaxStats Ltd",
+    "email": "info@taxstats.co.uk",
+    "url": "https://portal.taxstats.co.uk"
+  },
+  "homepage": "https://portal.taxstats.co.uk/claude",
+  "repository": "https://github.com/TaxStatsCloud/taxstats-claude",
+  "license": "MIT",
+  "keywords": ["accounting", "bookkeeping", "vat", "making-tax-digital", "uk", "invoicing"]
+}
