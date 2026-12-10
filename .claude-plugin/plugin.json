@@ -9,7 +9,16 @@
     "url": "https://portal.taxstats.co.uk"
   },
   "homepage": "https://portal.taxstats.co.uk/claude",
+  "privacyPolicyUrl": "https://portal.taxstats.co.uk/legal/privacy-policy",
   "repository": "https://github.com/TaxStatsCloud/taxstats-claude",
   "license": "MIT",
-  "keywords": ["accounting", "bookkeeping", "vat", "making-tax-digital", "uk", "invoicing"]
+  "keywords": [
+    "accounting",
+    "bookkeeping",
+    "vat",
+    "making-tax-digital",
+    "uk",
+    "invoicing"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
